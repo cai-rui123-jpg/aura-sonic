@@ -1,0 +1,37 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# User-dropped local audio files
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.m4a
+*.aac
+*.opus
+
+# Exported recordings & temporary renders
+*.webm
+*.mp4
+*.mov
+_site/
+
+# Keep Flow UI art assets tracked
+!assets/
+!assets/*.png
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+*.swp
+*.tmp
